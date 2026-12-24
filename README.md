@@ -69,6 +69,19 @@ A full-stack RAG application that allows users to upload PDF/TXT documents and a
 
 🔗 [Live Application](https://ai-knowledge-assistant-taupe.vercel.app)
 
+**2. Analytics Dashboard Application**
+
+-A full-stack admin dashboard for managing products, customer orders and business performance analytics.
+-Developed a responsive dashboard managing a catalog of 100+ products, customer orders and sales analytics.
+-Integrated Supabase authentication, storage and real-time backend synchronization across 7+ normalized PostgreSQL tables.
+-Implemented Admin/User role-based access control with 5+ Row Level Security (RLS) policies and custom SQL functions to enforce data isolation and permissions.
+-Built interactive analytics charts using Recharts and SQL triggers for daily sales aggregation.
+-Implemented one-click PDF report exports using jsPDF.
+
+*Tech*: React 18, TypeScript, Tailwind CSS, Supabase, PostgreSQL, SQL Triggers, Recharts, jsPDF
+
+🔗 [Live Application](https://analytics-dashboard-application.vercel.app)
+
 ---
 
 ### 📚 Core Computer Science
